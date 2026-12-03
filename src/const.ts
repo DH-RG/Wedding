@@ -119,6 +119,6 @@ export const GROOM_INFO = [
     relation: "신랑 어머니",
     name: GROOM_MOTHER,
     phone: "010-2578-9091",
-    account: "국민은행 000000000000",
+    account: "농협 352-2428-8437-93",
   },
 ]
