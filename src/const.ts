@@ -87,13 +87,13 @@ export const BRIDE_INFO = [
   {
     relation: "신부 아버지",
     name: BRIDE_FATHER,
-    phone: "010-0000-0000",
+    phone: "010-6396-2887",
     account: "새마을금고 9003-2738-3201-8",
   },
   {
     relation: "신부 어머니",
     name: BRIDE_MOTHER,
-    phone: "010-0000-0000",
+    phone: "010-6388-2887",
     account: "새마을금고 9004-0027-0926-6",
   },
 ]
