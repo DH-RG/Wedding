@@ -44,7 +44,7 @@ export const ShareButton = () => {
                 "//" +
                 window.location.host +
                 baseUrl +
-                "/preview_image_v3.png",
+                "/preview_image_v3.jpg",
               link: {
                 mobileWebUrl:
                   window.location.protocol +
