@@ -382,16 +382,22 @@ export const Gallery = () => {
 
           {/* 하단 인디케이터 (점) */}
           <div className="carousel-indicator">
-            {CAROUSEL_ITEMS.map((_, idx) => (
-              <button
-                key={idx}
-                className={`indicator${idx === slide ? " active" : ""}`}
-                onClick={() =>
-                  onIndicatorClick(statusRef.current, slideRef.current, idx)
-                }
-              />
-            ))}
-          </div>
+            {[0, 15].map((startIdx) => (
+              <div className="indicator-row" key={startIdx}>
+                {CAROUSEL_ITEMS.slice(startIdx, startIdx + 15).map((_, offset) => {
+                const idx = startIdx + offset
+                return (
+                  <button
+                    key={idx}
+                    type="button"
+                    className={`indicator${idx === slide ? " active" : ""}`}
+                    onClick={() => onIndicatorClick(statusRef.current, slideRef.current, idx)}
+                  />
+                )
+              })}
+            </div>
+          ))}
+        </div>
         </div>
 
         <div className="break" />
